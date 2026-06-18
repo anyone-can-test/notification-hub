@@ -12,100 +12,127 @@
 
 <span id="template"></span>
 
-## Template
+## Templates
 
-You can save frequently used messages or messages that require a certain format as a template and set up the saved template to send messages when you send them. For example, if you template frequently used messages, such as customer support, notice items, notifications, or marketing messages, you only need to modify and send parts of the information without having to write the same thing each time.
+You can save frequently used messages or messages that require a consistent format as templates, and then use those saved templates when sending messages. For example, if you create templates for frequently used messages such as customer support, announcements, notifications, or marketing messages, you can send them by modifying only some information instead of writing the same content every time.
 
 <a id="category"></a>
 
 ### Category
-* First, select a root category and click **+ Add Category** to create a category.
-* The categories are created under the selected categories.
+* First, select the root category and click **+ Add Category** to create a category.
+* A category is created under the selected category.
 
 <a id="template"></a>
 
 ### Template
-1. Select the category to which the template belongs and click **+ Register Template**. Go to the Create Template page and display additional settings for the selected message channel.
-2. Finish the settings required by the subject and content and each message channel and click **Register**.
+1. Select the category to which the template belongs and click **+ Register Template**. You are taken to the template creation page, where additional settings for the selected message channel are displayed.
+2. Complete the title, content, and the settings required by each message channel, and then click **Register**.
 
 <a id="alimtalk-template"></a>
 
-#### AlimTalk Template
+#### Alim Talk Template
 
-AlimTalk template can be used only after receiving approval from Kakao's inspection after requesting registration.
+An Alim Talk template must receive Kakao's review and approval after a registration request before it can be used.
 
-* Registrable message types include Channel Add type, Basic type, Additional information type, and Complex type.
-* Registrable highlights types include Highlight type, Image type and Item list type .
-* Choose the type you want to create a template.
+* Supported message types include channel add, basic, supplementary information, and composite.
+* Supported emphasis types include emphasized text, image, and item list.
+* Select the type you want and create the template.
 
-* Kakao AlimTalk Guide
-    * [[ AlimTalk Creation Guide]](https://kakaobusiness.gitbook.io/main/ad/bizmessage/notice-friend/content-guide), [[ AlimTalk Review Guide]](https://kakaobusiness.gitbook.io/main/ad/bizmessage/notice-friend/audit), [[ AlimTalk Whitelist]](https://kakaobusiness.gitbook.io/main/ad/bizmessage/notice-friend/audit/white-list), [[ AlimTalk Blacklist]](https://kakaobusiness.gitbook.io/main/ad/bizmessage/notice-friend/audit/black-list)
+* Kakao Alim Talk guides
+    * [[Alim Talk Creation Guide]](https://kakaobusiness.gitbook.io/main/ad/bizmessage/notice-friend/content-guide), [[Alim Talk Review Guide]](https://kakaobusiness.gitbook.io/main/ad/bizmessage/notice-friend/audit), [[Alim Talk Whitelist]](https://kakaobusiness.gitbook.io/main/ad/bizmessage/notice-friend/audit/white-list), [[Alim Talk Blacklist]](https://kakaobusiness.gitbook.io/main/ad/bizmessage/notice-friend/audit/black-list)
 * Sender profile/group
-    * Select sender profile or sender profile group to which you want to register the template. If you register for a group, the template is available to all sender profiles in the group.
-    * If the same template code exists in the sender profile/group, the template registered in the sender profile is sent first.
-    * For sender profile groups,  ‘Channel add type‘ or  'complex type’ message types cannot be registered as templates.
-* Template Code / Template Name
-    * You cannot duplicate the same template code and template name in one outgoing profile/group.
-* Template Content
-    * AlimTalk can be written up to 1,000 characters, including variables, URLs, spaces, and button names, regardless of Korean or English. If you register by entering variables, consider the contents to be replaced and create a template.<br/> See [AlimTalk Template Notes](https://docs.nhncloud.com/ko/Notification/KakaoTalk%20Bizmessage/ko/alimtalk-overview/#_3) for a detailed guide on the number of characters.
-    * Create a variable in the form of #{variable}. (Example: #{HongGildong}'s package will be delivered today (#{09:50})
-    * When registering a button, the button name cannot be entered as a variable, and the button url can be entered as a variable. (Example http://kakao.com/#{변수})
-    * When registering a button url, url_mobile, url_pc links must include 'http://' and 'https://'가 and the 'scheme_ios, 'scheme_android links must be registered according to the scheme type. Otherwise, template registration will not be possible.
-* Whether it is a security template
-    * When securing the template, the message content is not exposed on devices other than mobile (expose the phrase 'Please check on mobile')
-    * In the case of general messages, the setting values may change during inspection, and be sure to check the security of OTP, authentication number, password, and credit information/grade change guide template.
+    * Select the sender profile or sender profile group to register the template under. If registered under a group, all sender profiles included in the group can use the template.
+    * If the same template code exists in the sender profile and the group, the template registered under the sender profile takes priority for sending.
+    * For sender profile groups, you cannot register templates using the "channel add" or "composite" message types.
+* Template code/template name
+    * You cannot register duplicate template codes or template names under the same sender profile or group.
+
+* Template content
+    * Alim Talk allows up to 1,000 characters regardless of language, including variables, URLs, spaces, and button names. If you include variables, write the template with the substituted content in mind as well.<br/> For detailed character count guidelines, see [Alim Talk Template Guidelines](https://docs.nhncloud.com/en/Notification/KakaoTalk%20Bizmessage/ko/alimtalk-overview/#_3).
+    * Write variables in the format #{variable}. (Example: The package for #{Hong Gildong} is scheduled to be delivered today at (#{09:50}).)
+    * When registering buttons, variables cannot be entered for the button name, but variables can be entered for the button URL. (Example: http://kakao.com/#{variable})
+    * When registering button URLs, the url_mobile and url_pc links must include 'http://' or 'https://', and the scheme_ios and scheme_android links must be registered in the correct scheme format. Otherwise, template registration will fail.
+* Security template
+    * If security is enabled for a template, the message content is not exposed on devices other than mobile devices (the message "Please check on mobile" is displayed instead).
+    * For general messages, the setting value may be changed during review. Templates for OTP, authentication codes, passwords, and credit information/grade change notifications must have security enabled.
 
 <a id="alimtalk-template-button"></a>
 
-#### AlimTalk Template button
-* You can register **up to 5 buttons** per template.
-* Quick Reply
-    * Tracking and plug-in types are not available and other types can be used the same as buttons.
-    * You can use up to 10 buttons per template, and the number of buttons is limited to 2 when using a direct connection.
+#### Alim Talk Template Buttons
+* You can register up to 5 buttons per template.
+* Quick reply
+    * Quick reply cannot use tracking shipment and plug-in types, and other types can be used the same as buttons.
+    * You can use up to 10 quick replies per template. When quick reply is used, the number of buttons is limited to 2.
 
-| Button type | Description |
+| Button Type | Description |
 | --- | --- |
-| View delivery  | - Go to the View delivery page.<br/> - Check the delivery company that supports invoice number pattern and tracking button. [[AlimTalk Tracking Invoice Number Pattern Guide]](https://www.nhncloud.com/kr/support/notice/detail/1455)|
-| Web link | - Go to your mobile or PC webpage.<br/> - You can set URL links as variables. |
-| App link | - Run the app with a custom scheme.<br/> - You must set up custom schemes to run on Android and iOS respectively. |
-| Bot Keyword | - The name of the button is forwarded to consultation agent.<br/> - If a channel that does not support consultation talk adds the corresponding button, AlimTalk cannot be sent. |
-| Message forwarding | - The name of the button, the body of the message, is forwarded to consultation agent.<br/> - If a channel that does not support consultation talk adds the corresponding button, AlimTalk cannot be sent. |
-| Switch to a consultation talk | -Connect to consultation talk<br/> - If a channel that does not support consultation talk adds the corresponding button, AlimTalk cannot be sent. |
-| Switching to Bot | -Chatbot is called<br/> - If a channel that does not support consultation talk adds the corresponding button, AlimTalk cannot be sent. |
-| Add channel | - Add the channel that sent AlimTalk. The exposure location is only available on the first button.<br/> - If a channel is already added, it will not appear to the receiver. |
-| Image Secure Transfer Plugin | - If image contains sensitive information, it encrypts and transfers within the chat window.<br/> - You need to create Bizplugin. [[Bizplugin Guide]](https://business.kakao.com/info/talkbizplugin/) |
-| Personal Information Use Plug-in | - In the chat window, consent is obtained to collect personal information necessary to provide services without signing up for membership.<br/> - You need to create Bizplugin. [[Bizplugin Guide]](https://business.kakao.com/info/talkbizplugin/) |
-| One-Click Payment Plugin | - Users can pay for the product without changing screens within the chat window.<br/> - The payment plug-in does not support registration directly on the platform, so contact [Kakao Customer Center](https://cs.kakao.com/helps?service=127&category=572&locale=ko). | 
-| Business Form | - If you created a business form and connected it to the current channel, the business form you set is called when you click the button.<br/> - Business Form Creation is required: [[Business Form Guide]](https://business.kakao.com/info/talkbizform/) |
+| Tracking Shipment | - Navigates to the courier's delivery tracking page.<br/> - Check the couriers that support the delivery tracking button and the invoice number patterns for each courier. [[Alim Talk Delivery Tracking Invoice Number Pattern Guide]](https://www.nhncloud.com/kr/support/notice/detail/1455)|
+| Web Link | - Navigates to a mobile or PC web page.<br/> - URL links can be set as variables. |
+| App Link | - Launches an app using a custom scheme.<br/> - You must set a separate custom scheme for Android and iOS. |
+| Bot Keyword | - The button name is delivered to the agent.<br/> - If a channel that does not support consultation talk adds this button, Alim Talk sending is not available. |
+| Message Delivery | - The button name and message body are delivered to the agent.<br/> - If a channel that does not support consultation talk adds this button, Alim Talk sending is not available. |
+| Bot for Consultation | - Connects to consultation talk.<br/> - If a channel that does not support consultation talk adds this button, Alim Talk sending is not available. |
+| Bot Transfer | - Invokes a chatbot.<br/> - If a channel that does not support consultation talk adds this button, Alim Talk sending is not available. |
+| Add Channel | - Adds the channel that sent the Alim Talk. Can only be placed as the first button.<br/> - If the channel has already been added, it is not displayed to the recipient. |
+| Image Secure Transmission Plugin | - Encrypts and transmits images containing sensitive information within the chat window.<br/> - Biz Plugin creation is required. [[Biz Plugin Guide]](https://business.kakao.com/info/talkbizplugin/) |
+| Personal Information Use Plugin | - Collects consent to collect personal information required to provide a service without membership registration, within the chat window.<br/> - Biz Plugin creation is required. [[Biz Plugin Guide]](https://business.kakao.com/info/talkbizplugin/) |
+| One-click Payment Plugin | - Allows users to purchase products within the chat window without switching screens.<br/> - The payment plugin does not support direct registration on the platform. Contact the [Kakao Customer Center](https://cs.kakao.com/helps?service=127&category=572&locale=ko) for assistance. |
+| Business Form | - If a business form has been created and linked to the current channel, clicking the button invokes the configured business form.<br/> - Business form creation is required. [[Business Form Guide]](https://business.kakao.com/info/talkbizform/) |
 
 <a id="template-inspection"></a>
 
-#### Template inspection
-The inspection and review of AlimTalk template will be conducted directly by Kakao, and will be processed sequentially within 2 business days after the inspection request.
+#### Template Review
+Template review and evaluation for Alim Talk is conducted directly by Kakao and is processed sequentially within 2 business days of the review request.
 
-* Register a template inquiry
-    * If you have an opinion to convey to the Kakao inspection officer before requesting an inspection, enter the information in the Enquiry Registration box. You cannot inquire about templates in the Request/Approval status. (Only templates in the **Inquiry/Return** status can be registered.)
-    * Enquiries registered will be added to the inspection results, which will be confirmed by the Kakao inspection representative.
-    * Inquiries about the purpose of the template and reasons for return will be added to the inspection results.
-    * If you reject the template, you can re-examine it by clicking **Register** and **Modify**.
+* Registering a template inquiry
+    * If you have feedback to deliver to Kakao's review team before submitting a review request, enter the content in the inquiry field. Templates in the requested or approved status cannot have inquiries submitted. (Only templates in **Under Review/Rejected** status can have inquiries registered.)
+    * Registered inquiries are added to the review results and are reviewed by the Kakao review team.
+    * Inquiries about the purpose of the template and rejection reasons are added to the review results.
+    * If a template is rejected, you can click **Register Inquiry** and **Edit** to request re-review.
 
 <a id="template-status"></a>
 
-#### Template status
-* When registering a template, it is updated in the order of **Request > Under Inspection > Approval/Return** status.
-* After registering the template, it will remain the same for 1 year or transition to **Idle** state if there are no additional deliveries. See the relevant guide at [AlimTalk Template Notes](https://docs.nhncloud.com/ko/Notification/KakaoTalk%20Bizmessage/ko/alimtalk-overview/#_3).
+#### Template Status
+* When a template is registered, the status is updated in the following order: **Requested > Under Review > Approved/Rejected**.
+* After registration, if a template remains in the same status for one year or has no additional sending activity, it transitions to **Dormant** status. For related guidelines, see [Alim Talk Template Guidelines](https://docs.nhncloud.com/en/Notification/KakaoTalk%20Bizmessage/ko/alimtalk-overview/#_3).
 
 <a id="modify-templates"></a>
 
-#### Modify Templates
-* You can modify only templates in ** Approval/Return ** state.
-* When re-inspection is complete after modifying the approved template, the existing template contents will be replaced with the modified one.
-* Sender profiles/groups and template codes cannot be modified.
-* Modified templates will be inspected again from ** Under Inspection** status.
+#### Edit Template
+* Only templates in **Approved/Rejected** status can be edited.
+* When an approved template is edited and review is complete, the existing template content is replaced with the edited content.
+* The sender profile/group and template code cannot be edited.
+* An edited template restarts the review process from **Under Review** status.
 
 <a id="delete-templates"></a>
 
-#### Delete Templates
-* You can delete only templates with Request/Return status.
-* The returned template can be re-registered after **Delete**.
-* Deleted template code can be reused.
+#### Delete Template
+* Only templates in requested or rejected status can be deleted.
+* A rejected template can be re-registered after **deletion**.
+* A deleted template code can be reused.
+
+#### Brand Message Template
+Unlike Alim Talk templates, brand message templates do not go through a review process and can be freely created, edited, and deleted.
+
+* Select a sender profile and register a template.
+* Template codes are not entered by the user directly; instead, Kakao assigns a random identifier.
+* Select a message type and write the content.
+    * Supported message types: text, image, wide image, wide item list, carousel feed, premium video, commerce, carousel commerce
+* You can register buttons.
+    * Supported button types: web link, app link, bot keyword, message delivery, bot for consultation, bot transfer, business form, add channel
+* You can register coupons.
+* To attach an image, you must register the image first.
+
+#### Public Alim Talk Template
+Public Alim Talk templates are templates that Kakao creates, reviews, and publishes directly. They can be used by all businesses and are not tied to a specific sender profile. Since they are already Kakao-reviewed, they can be used for sending immediately without a separate review request.
+
+* Automatic registration
+    * When a sender profile is registered, public Alim Talk templates are automatically synchronized and displayed in the console. After that, when new public templates are published on Kakao, they are periodically synchronized automatically.
+    * Public Alim Talk templates are automatically categorized under the **Kakao** category. This category is created and managed by the system, so users cannot edit or delete it directly.
+* Usage restrictions
+    * Public Alim Talk templates are managed by Kakao and cannot be edited or deleted in the console.
+    * Public Alim Talk templates cannot be moved to a general category, and general templates cannot be moved to the **Kakao** category.
+* Sending
+    * Because public Alim Talk templates are not tied to a specific sender profile, you must select the sender profile to use when sending.
+    * At least one active sender profile must be registered.
+    * Since review is already complete, you can send immediately without waiting for review.
