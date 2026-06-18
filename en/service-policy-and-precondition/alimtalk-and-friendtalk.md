@@ -5,9 +5,9 @@
     display: inline !important;
 }
 </style>
-<h1>AlimTalk</h1>
+<h1>AlimTalk/Brand Messages</h1>
 
-**Notification > Notification Hub > Usage Policy and Preset Guide > AlimTalk**
+**Notification > Notification Hub > Service Policy and Prerequisites > AlimTalk/Brand Messages**
 
 ## Create Sender Profile
 In accordance with the Kakao policy, you must first open a business-authentication channel at the KakaoTalk Channel Manager Center to send KakaoTalk Biz messages.
@@ -58,3 +58,68 @@ When using AlimTalk, the customer should inform the receiver of the following pr
 * If you do not want to receive AlimTalk, please refer to the following.
   * The sender's contact information (customer center, etc.) should be provided to inform the caller that he/she can unsubscribe.
   * You can block senders by selecting [Block AlimTalk] in top layer of the chat room where the notification talk was received.
+# Brand Message
+
+Brand Message is a KakaoTalk Bizmessage product that allows you to send advertising messages to members who have agreed to receive marketing communications (hereinafter referred to as marketing consent) from the advertiser, regardless of whether they are KakaoTalk channel friends.
+
+* You can send advertising messages not only to channel friends, but also to non-friends among users who have given marketing consent.
+* Brand Message can only be used to send advertising messages.
+* Send text and images at a lower cost than LMS/MMS.
+* Both template and free-form sending are available.
+* If a Brand Message fails to send, you can send a text message instead.
+
+## Create a Sender Profile
+
+Brand messages use the same KakaoTalk sender profile as AlimTalk. To create a sender profile, refer to **AlimTalk > Create a Sender Profile** above.
+
+## Delivery Targets and Targeting
+
+Brand messages are divided into customer targeting and friend targeting based on the type of delivery target.
+
+### Customer Targeting
+
+Customer targeting sends messages to users who have agreed to receive marketing messages from the advertiser. To use customer targeting, you must complete the **Apply for Customer Targeting** request in advance. The sender profile must have an 080 opt-out number registered. The eligible recipients vary depending on the targeting type.
+
+For more information about applying for customer targeting, see **Console User Guide** > **Sender Information** > **Apply for Customer Targeting**.
+
+* **M**: Sends advertising messages to all users who have agreed to receive marketing messages. If the recipient is not a channel friend, the message is sent as a channel message that includes free opt-out information.
+* **N**: Sends advertising messages to users who have agreed to receive marketing messages, excluding channel friends.
+* **O**: Sends advertising messages to channel friends among users who have agreed to receive marketing messages.
+
+#### Conditions for Sending Messages to Non-Friends
+
+To send messages to non-friends (targeting M, N), all of the following conditions must be met:
+
+* Business-verified channel
+* Business registration number registered
+* Channel customer service phone number registered
+* At least 50,000 channel friends
+* A record of at least one successful AlimTalk delivery within the last 3 months
+
+### Friend Targeting
+
+Friend targeting sends messages to all KakaoTalk channel friends. Registering an 080 opt-out number is not required.
+
+## Register 080 Opt-Out Number
+
+When sending messages to customers (targeting M, N, O), you must register an 080 opt-out number in the sender profile.
+
+* The 080 opt-out number is applied collectively to all sender profiles belonging to other organizations, projects, and dealers that use the same KakaoTalk channel.
+* You can manage opt-out subscriptions for the 080 opt-out number by integrating with the NHN Cloud SMS service.
+
+## Night-Time Delivery Restriction
+
+Brand messages are advertising messages, and therefore, sending them during night-time hours is restricted according to the Telecommunications Network Act.
+
+* Delivery restricted during night: 20:50~08:00 on the following day
+* If a send request is made during night-time hours, it will either be treated as a failure or resent after the restriction is lifted, depending on the detailed settings.
+
+## Caution
+
+Brand messages are advertising messages, so you must comply with the following requirements:
+
+* The message must begin with "(ad)" at the very front if it contains advertising content.
+* The sender's name and contact information must appear above the message body.
+* The message must clearly and specifically indicate the method by which recipients can opt out or withdraw their consent to receive messages.
+* If recipients are required to take additional steps (such as signing in) to opt out, this is considered a violation of the law because it makes opting out unnecessarily difficult.
+* If business verification is revoked, the permission to send non-friend messages (targeting M and N) will be revoked as well.
