@@ -299,7 +299,10 @@ For information on how to create a sender profile, refer to **Service Policy and
 4. Click **Confirm > Register** to complete sender profile registration.
 
 !!! danger "Caution"
-**The default maximum daily delivery count for AlimTalk is 1,000**. To change the maximum daily delivery count, contact [Customer Center](https://www.nhncloud.com/kr/support/inquiry).
+    **The default maximum daily delivery count for AlimTalk is 1,000**. To change the maximum daily delivery count, contact [Customer Center](https://www.nhncloud.com/kr/support/inquiry).
+
+!!! danger "Caution"
+    Brand messages **can only be sent as advertising (AD) messages**. When sending to customers (Targeting M, N, O), **registering an 080 opt-out number in the sender profile is required**.
 
 <span id="manage-sender-profile-group"></span>
 
@@ -352,6 +355,28 @@ Group tags can only be used for brand messages. AlimTalk is not applicable.
 
 * Click **+ Register Group Tag** to enter a group tag name and register it.
 * Select the checkbox of the group tag to modify or delete, and click **Modify Group Tag** or **Delete Group Tag**.
+
+<span id="delete-sender-profile"></span>
+
+<a id="delete-a-sender-profile"></a>
+
+### Apply for Customer-Targeted Delivery
+
+To use customer-targeted delivery for brand messages, you must submit an application. Without an application, you cannot use customer-targeted delivery (targeting M, N, O).
+
+1. In the sender profile details, click **Apply for Customer-Targeted Delivery**.
+2. Upload the evidence of consent to receive advertising information.
+    * The evidence file is stored per KakaoTalk channel, so any changes are applied to all sender profiles of other dealers on the same channel.
+    * If a file uploaded by another dealer already exists, you can submit an application without uploading a file.
+3. An application is approved when all of the following conditions are met:
+    * Business-certified channel
+    * Business registration number registered
+    * Channel customer service phone number registered
+    * Channel friend count of 50,000 or more
+    * History of successful AlimTalk message delivery within the last 3 months
+
+!!! danger "Caution"
+    If business certification is revoked, your permission to use customer-targeted delivery is also revoked. After business certification re-review, you must submit a new application.
 
 <span id="delete-sender-profile"></span>
 
