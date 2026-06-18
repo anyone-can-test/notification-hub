@@ -3,6 +3,17 @@
 <h1>Notification Hub Release Notes</h1>
 
 **Notification > Notification Hub > Release Notes**
+## June 23, 2026
+### Added Features
+* [Console] Added the AlimTalk shared template feature
+    * Provides message templates that can be used universally regardless of industry, such as for orders, payments, and deliveries. These templates can be used without a separate review process.
+* [Console, API] Launched the Branded Message channel
+    * Supports sending KakaoTalk Branded Messages.
+    * Eligible recipients: company members (groups M, N, and O), channel friends (existing group I targeted sending)
+    * Key differences compared to Branded Messages in the existing KakaoTalk Bizmessage product:
+        * Added group O targeting: sends messages to channel friends among members who have agreed to receive advertising messages from the company
+        * Messages targeting company members can only be received by users on KakaoTalk version 25.4.0 or later
+
 ## May 27, 2026
 <a id="added-features"></a>
 
